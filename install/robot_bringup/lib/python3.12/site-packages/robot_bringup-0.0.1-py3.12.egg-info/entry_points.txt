@@ -1,0 +1,6 @@
+[console_scripts]
+ld06_node = robot_bringup.ld06_node:main
+lidar_obstacle_node = robot_bringup.lidar_obstacle_node:main
+lidar_safety = robot_bringup.lidar_safety:main
+mission_master = robot_bringup.mission_master:main
+ros_stream = robot_bringup.ros_stream:main

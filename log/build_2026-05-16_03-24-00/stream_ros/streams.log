@@ -1,0 +1,37 @@
+[3.482s] Invoking command in '/home/artem/ros2_ws/src/stream_ros': PYTHONPATH=/home/artem/ros2_ws/build/stream_ros/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/artem/ros2_ws/install/stream_ros/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/stream_ros build --build-base /home/artem/ros2_ws/build/stream_ros/build install --record /home/artem/ros2_ws/build/stream_ros/install.log --single-version-externally-managed install_data
+[4.445s] running egg_info
+[4.445s] creating ../../build/stream_ros/stream_ros.egg-info
+[4.497s] writing ../../build/stream_ros/stream_ros.egg-info/PKG-INFO
+[4.497s] writing dependency_links to ../../build/stream_ros/stream_ros.egg-info/dependency_links.txt
+[4.497s] writing entry points to ../../build/stream_ros/stream_ros.egg-info/entry_points.txt
+[4.498s] writing requirements to ../../build/stream_ros/stream_ros.egg-info/requires.txt
+[4.498s] writing top-level names to ../../build/stream_ros/stream_ros.egg-info/top_level.txt
+[4.498s] writing manifest file '../../build/stream_ros/stream_ros.egg-info/SOURCES.txt'
+[4.557s] reading manifest file '../../build/stream_ros/stream_ros.egg-info/SOURCES.txt'
+[4.558s] writing manifest file '../../build/stream_ros/stream_ros.egg-info/SOURCES.txt'
+[4.558s] running build
+[4.558s] running build_py
+[4.558s] creating /home/artem/ros2_ws/build/stream_ros/build
+[4.561s] creating /home/artem/ros2_ws/build/stream_ros/build/lib
+[4.561s] creating /home/artem/ros2_ws/build/stream_ros/build/lib/stream_ros
+[4.561s] copying stream_ros/ros_stream.py -> /home/artem/ros2_ws/build/stream_ros/build/lib/stream_ros
+[4.561s] copying stream_ros/__init__.py -> /home/artem/ros2_ws/build/stream_ros/build/lib/stream_ros
+[4.561s] running install
+[4.571s] running install_lib
+[4.602s] creating /home/artem/ros2_ws/install/stream_ros/lib/python3.12/site-packages/stream_ros
+[4.602s] copying /home/artem/ros2_ws/build/stream_ros/build/lib/stream_ros/ros_stream.py -> /home/artem/ros2_ws/install/stream_ros/lib/python3.12/site-packages/stream_ros
+[4.602s] copying /home/artem/ros2_ws/build/stream_ros/build/lib/stream_ros/__init__.py -> /home/artem/ros2_ws/install/stream_ros/lib/python3.12/site-packages/stream_ros
+[4.602s] byte-compiling /home/artem/ros2_ws/install/stream_ros/lib/python3.12/site-packages/stream_ros/ros_stream.py to ros_stream.cpython-312.pyc
+[4.604s] byte-compiling /home/artem/ros2_ws/install/stream_ros/lib/python3.12/site-packages/stream_ros/__init__.py to __init__.cpython-312.pyc
+[4.604s] running install_data
+[4.605s] creating /home/artem/ros2_ws/install/stream_ros/share/ament_index
+[4.605s] creating /home/artem/ros2_ws/install/stream_ros/share/ament_index/resource_index
+[4.607s] creating /home/artem/ros2_ws/install/stream_ros/share/ament_index/resource_index/packages
+[4.607s] copying resource/stream_ros -> /home/artem/ros2_ws/install/stream_ros/share/ament_index/resource_index/packages
+[4.607s] copying package.xml -> /home/artem/ros2_ws/install/stream_ros/share/stream_ros
+[4.607s] running install_egg_info
+[4.648s] Copying ../../build/stream_ros/stream_ros.egg-info to /home/artem/ros2_ws/install/stream_ros/lib/python3.12/site-packages/stream_ros-0.0.0-py3.12.egg-info
+[4.649s] running install_scripts
+[4.923s] Installing ros_stream script to /home/artem/ros2_ws/install/stream_ros/lib/stream_ros
+[4.926s] writing list of installed files to '/home/artem/ros2_ws/build/stream_ros/install.log'
+[5.050s] Invoked command in '/home/artem/ros2_ws/src/stream_ros' returned '0': PYTHONPATH=/home/artem/ros2_ws/build/stream_ros/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/artem/ros2_ws/install/stream_ros/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/stream_ros build --build-base /home/artem/ros2_ws/build/stream_ros/build install --record /home/artem/ros2_ws/build/stream_ros/install.log --single-version-externally-managed install_data

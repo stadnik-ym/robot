@@ -1,0 +1,4 @@
+[console_scripts]
+diff_drive_node = diff_drive_l298n.motor_node:main
+keyboard_teleop_node = diff_drive_l298n.keycontrol:main
+route_executor = diff_drive_l298n.route_executor:main

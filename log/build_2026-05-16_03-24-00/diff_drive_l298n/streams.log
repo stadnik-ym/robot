@@ -1,0 +1,45 @@
+[3.578s] Invoking command in '/home/artem/ros2_ws/src/diff_drive_l298n': PYTHONPATH=/home/artem/ros2_ws/build/diff_drive_l298n/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/artem/ros2_ws/install/diff_drive_l298n/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/diff_drive_l298n build --build-base /home/artem/ros2_ws/build/diff_drive_l298n/build install --record /home/artem/ros2_ws/build/diff_drive_l298n/install.log --single-version-externally-managed install_data
+[4.357s] running egg_info
+[4.357s] creating ../../build/diff_drive_l298n/diff_drive_l298n.egg-info
+[4.451s] writing ../../build/diff_drive_l298n/diff_drive_l298n.egg-info/PKG-INFO
+[4.465s] writing dependency_links to ../../build/diff_drive_l298n/diff_drive_l298n.egg-info/dependency_links.txt
+[4.469s] writing entry points to ../../build/diff_drive_l298n/diff_drive_l298n.egg-info/entry_points.txt
+[4.469s] writing requirements to ../../build/diff_drive_l298n/diff_drive_l298n.egg-info/requires.txt
+[4.469s] writing top-level names to ../../build/diff_drive_l298n/diff_drive_l298n.egg-info/top_level.txt
+[4.472s] writing manifest file '../../build/diff_drive_l298n/diff_drive_l298n.egg-info/SOURCES.txt'
+[4.550s] reading manifest file '../../build/diff_drive_l298n/diff_drive_l298n.egg-info/SOURCES.txt'
+[4.551s] writing manifest file '../../build/diff_drive_l298n/diff_drive_l298n.egg-info/SOURCES.txt'
+[4.551s] running build
+[4.551s] running build_py
+[4.552s] creating /home/artem/ros2_ws/build/diff_drive_l298n/build
+[4.552s] creating /home/artem/ros2_ws/build/diff_drive_l298n/build/lib
+[4.553s] creating /home/artem/ros2_ws/build/diff_drive_l298n/build/lib/diff_drive_l298n
+[4.553s] copying diff_drive_l298n/keycontrol.py -> /home/artem/ros2_ws/build/diff_drive_l298n/build/lib/diff_drive_l298n
+[4.553s] copying diff_drive_l298n/motor_node.py -> /home/artem/ros2_ws/build/diff_drive_l298n/build/lib/diff_drive_l298n
+[4.553s] copying diff_drive_l298n/__init__.py -> /home/artem/ros2_ws/build/diff_drive_l298n/build/lib/diff_drive_l298n
+[4.553s] copying diff_drive_l298n/route_executor.py -> /home/artem/ros2_ws/build/diff_drive_l298n/build/lib/diff_drive_l298n
+[4.555s] running install
+[4.568s] running install_lib
+[4.598s] creating /home/artem/ros2_ws/install/diff_drive_l298n/lib/python3.12/site-packages/diff_drive_l298n
+[4.598s] copying /home/artem/ros2_ws/build/diff_drive_l298n/build/lib/diff_drive_l298n/keycontrol.py -> /home/artem/ros2_ws/install/diff_drive_l298n/lib/python3.12/site-packages/diff_drive_l298n
+[4.598s] copying /home/artem/ros2_ws/build/diff_drive_l298n/build/lib/diff_drive_l298n/motor_node.py -> /home/artem/ros2_ws/install/diff_drive_l298n/lib/python3.12/site-packages/diff_drive_l298n
+[4.599s] copying /home/artem/ros2_ws/build/diff_drive_l298n/build/lib/diff_drive_l298n/__init__.py -> /home/artem/ros2_ws/install/diff_drive_l298n/lib/python3.12/site-packages/diff_drive_l298n
+[4.599s] copying /home/artem/ros2_ws/build/diff_drive_l298n/build/lib/diff_drive_l298n/route_executor.py -> /home/artem/ros2_ws/install/diff_drive_l298n/lib/python3.12/site-packages/diff_drive_l298n
+[4.600s] byte-compiling /home/artem/ros2_ws/install/diff_drive_l298n/lib/python3.12/site-packages/diff_drive_l298n/keycontrol.py to keycontrol.cpython-312.pyc
+[4.604s] byte-compiling /home/artem/ros2_ws/install/diff_drive_l298n/lib/python3.12/site-packages/diff_drive_l298n/motor_node.py to motor_node.cpython-312.pyc
+[4.606s] byte-compiling /home/artem/ros2_ws/install/diff_drive_l298n/lib/python3.12/site-packages/diff_drive_l298n/__init__.py to __init__.cpython-312.pyc
+[4.606s] byte-compiling /home/artem/ros2_ws/install/diff_drive_l298n/lib/python3.12/site-packages/diff_drive_l298n/route_executor.py to route_executor.cpython-312.pyc
+[4.608s] running install_data
+[4.608s] creating /home/artem/ros2_ws/install/diff_drive_l298n/share/ament_index
+[4.608s] creating /home/artem/ros2_ws/install/diff_drive_l298n/share/ament_index/resource_index
+[4.609s] creating /home/artem/ros2_ws/install/diff_drive_l298n/share/ament_index/resource_index/packages
+[4.609s] copying resource/diff_drive_l298n -> /home/artem/ros2_ws/install/diff_drive_l298n/share/ament_index/resource_index/packages
+[4.611s] copying package.xml -> /home/artem/ros2_ws/install/diff_drive_l298n/share/diff_drive_l298n
+[4.611s] running install_egg_info
+[4.640s] Copying ../../build/diff_drive_l298n/diff_drive_l298n.egg-info to /home/artem/ros2_ws/install/diff_drive_l298n/lib/python3.12/site-packages/diff_drive_l298n-0.0.0-py3.12.egg-info
+[4.649s] running install_scripts
+[4.903s] Installing diff_drive_node script to /home/artem/ros2_ws/install/diff_drive_l298n/lib/diff_drive_l298n
+[4.903s] Installing keyboard_teleop_node script to /home/artem/ros2_ws/install/diff_drive_l298n/lib/diff_drive_l298n
+[4.903s] Installing route_executor script to /home/artem/ros2_ws/install/diff_drive_l298n/lib/diff_drive_l298n
+[4.904s] writing list of installed files to '/home/artem/ros2_ws/build/diff_drive_l298n/install.log'
+[5.035s] Invoked command in '/home/artem/ros2_ws/src/diff_drive_l298n' returned '0': PYTHONPATH=/home/artem/ros2_ws/build/diff_drive_l298n/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/artem/ros2_ws/install/diff_drive_l298n/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/diff_drive_l298n build --build-base /home/artem/ros2_ws/build/diff_drive_l298n/build install --record /home/artem/ros2_ws/build/diff_drive_l298n/install.log --single-version-externally-managed install_data

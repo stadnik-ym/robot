@@ -1,0 +1,2 @@
+[console_scripts]
+ros_stream = stream_ros.ros_stream:main

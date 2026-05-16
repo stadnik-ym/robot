@@ -1,0 +1,54 @@
+running egg_info
+creating ../../build/robot_bringup/robot_bringup.egg-info
+writing ../../build/robot_bringup/robot_bringup.egg-info/PKG-INFO
+writing dependency_links to ../../build/robot_bringup/robot_bringup.egg-info/dependency_links.txt
+writing entry points to ../../build/robot_bringup/robot_bringup.egg-info/entry_points.txt
+writing requirements to ../../build/robot_bringup/robot_bringup.egg-info/requires.txt
+writing top-level names to ../../build/robot_bringup/robot_bringup.egg-info/top_level.txt
+writing manifest file '../../build/robot_bringup/robot_bringup.egg-info/SOURCES.txt'
+reading manifest file '../../build/robot_bringup/robot_bringup.egg-info/SOURCES.txt'
+writing manifest file '../../build/robot_bringup/robot_bringup.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/artem/ros2_ws/build/robot_bringup/build
+creating /home/artem/ros2_ws/build/robot_bringup/build/lib
+creating /home/artem/ros2_ws/build/robot_bringup/build/lib/robot_bringup
+copying robot_bringup/ld06_node.py -> /home/artem/ros2_ws/build/robot_bringup/build/lib/robot_bringup
+copying robot_bringup/lidar_test1.py -> /home/artem/ros2_ws/build/robot_bringup/build/lib/robot_bringup
+copying robot_bringup/mission_master.py -> /home/artem/ros2_ws/build/robot_bringup/build/lib/robot_bringup
+copying robot_bringup/lidar_safety.py -> /home/artem/ros2_ws/build/robot_bringup/build/lib/robot_bringup
+copying robot_bringup/__init__.py -> /home/artem/ros2_ws/build/robot_bringup/build/lib/robot_bringup
+copying robot_bringup/lidar_obstacle_node.py -> /home/artem/ros2_ws/build/robot_bringup/build/lib/robot_bringup
+running install
+running install_lib
+creating /home/artem/ros2_ws/install/robot_bringup/lib/python3.12/site-packages/robot_bringup
+copying /home/artem/ros2_ws/build/robot_bringup/build/lib/robot_bringup/ld06_node.py -> /home/artem/ros2_ws/install/robot_bringup/lib/python3.12/site-packages/robot_bringup
+copying /home/artem/ros2_ws/build/robot_bringup/build/lib/robot_bringup/lidar_test1.py -> /home/artem/ros2_ws/install/robot_bringup/lib/python3.12/site-packages/robot_bringup
+copying /home/artem/ros2_ws/build/robot_bringup/build/lib/robot_bringup/mission_master.py -> /home/artem/ros2_ws/install/robot_bringup/lib/python3.12/site-packages/robot_bringup
+copying /home/artem/ros2_ws/build/robot_bringup/build/lib/robot_bringup/lidar_safety.py -> /home/artem/ros2_ws/install/robot_bringup/lib/python3.12/site-packages/robot_bringup
+copying /home/artem/ros2_ws/build/robot_bringup/build/lib/robot_bringup/__init__.py -> /home/artem/ros2_ws/install/robot_bringup/lib/python3.12/site-packages/robot_bringup
+copying /home/artem/ros2_ws/build/robot_bringup/build/lib/robot_bringup/lidar_obstacle_node.py -> /home/artem/ros2_ws/install/robot_bringup/lib/python3.12/site-packages/robot_bringup
+byte-compiling /home/artem/ros2_ws/install/robot_bringup/lib/python3.12/site-packages/robot_bringup/ld06_node.py to ld06_node.cpython-312.pyc
+byte-compiling /home/artem/ros2_ws/install/robot_bringup/lib/python3.12/site-packages/robot_bringup/lidar_test1.py to lidar_test1.cpython-312.pyc
+byte-compiling /home/artem/ros2_ws/install/robot_bringup/lib/python3.12/site-packages/robot_bringup/mission_master.py to mission_master.cpython-312.pyc
+byte-compiling /home/artem/ros2_ws/install/robot_bringup/lib/python3.12/site-packages/robot_bringup/lidar_safety.py to lidar_safety.cpython-312.pyc
+byte-compiling /home/artem/ros2_ws/install/robot_bringup/lib/python3.12/site-packages/robot_bringup/__init__.py to __init__.cpython-312.pyc
+byte-compiling /home/artem/ros2_ws/install/robot_bringup/lib/python3.12/site-packages/robot_bringup/lidar_obstacle_node.py to lidar_obstacle_node.cpython-312.pyc
+running install_data
+creating /home/artem/ros2_ws/install/robot_bringup/share/ament_index
+creating /home/artem/ros2_ws/install/robot_bringup/share/ament_index/resource_index
+creating /home/artem/ros2_ws/install/robot_bringup/share/ament_index/resource_index/packages
+copying resource/robot_bringup -> /home/artem/ros2_ws/install/robot_bringup/share/ament_index/resource_index/packages
+copying package.xml -> /home/artem/ros2_ws/install/robot_bringup/share/robot_bringup
+creating /home/artem/ros2_ws/install/robot_bringup/share/robot_bringup/launch
+copying launch/robot_mission.launch.py -> /home/artem/ros2_ws/install/robot_bringup/share/robot_bringup/launch
+copying launch/robot_auto.launch.py -> /home/artem/ros2_ws/install/robot_bringup/share/robot_bringup/launch
+running install_egg_info
+Copying ../../build/robot_bringup/robot_bringup.egg-info to /home/artem/ros2_ws/install/robot_bringup/lib/python3.12/site-packages/robot_bringup-0.0.1-py3.12.egg-info
+running install_scripts
+Installing ld06_node script to /home/artem/ros2_ws/install/robot_bringup/lib/robot_bringup
+Installing lidar_obstacle_node script to /home/artem/ros2_ws/install/robot_bringup/lib/robot_bringup
+Installing lidar_safety script to /home/artem/ros2_ws/install/robot_bringup/lib/robot_bringup
+Installing mission_master script to /home/artem/ros2_ws/install/robot_bringup/lib/robot_bringup
+Installing ros_stream script to /home/artem/ros2_ws/install/robot_bringup/lib/robot_bringup
+writing list of installed files to '/home/artem/ros2_ws/build/robot_bringup/install.log'

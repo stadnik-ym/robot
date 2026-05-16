@@ -1,0 +1,7 @@
+Metadata-Version: 2.1
+Name: stream-ros
+Version: 0.0.0
+Summary: ROS2 image stream web server
+Maintainer: artem
+Maintainer-email: artem@example.com
+License: MIT

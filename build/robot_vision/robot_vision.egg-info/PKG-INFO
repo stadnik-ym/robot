@@ -1,0 +1,7 @@
+Metadata-Version: 2.1
+Name: robot-vision
+Version: 0.0.1
+Summary: IMX708 camera, ArUco detector, debug vision processor and mission master
+Maintainer: artem
+Maintainer-email: artem@example.com
+License: MIT

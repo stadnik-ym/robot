@@ -1,0 +1,35 @@
+running egg_info
+creating ../../build/stream_ros/stream_ros.egg-info
+writing ../../build/stream_ros/stream_ros.egg-info/PKG-INFO
+writing dependency_links to ../../build/stream_ros/stream_ros.egg-info/dependency_links.txt
+writing entry points to ../../build/stream_ros/stream_ros.egg-info/entry_points.txt
+writing requirements to ../../build/stream_ros/stream_ros.egg-info/requires.txt
+writing top-level names to ../../build/stream_ros/stream_ros.egg-info/top_level.txt
+writing manifest file '../../build/stream_ros/stream_ros.egg-info/SOURCES.txt'
+reading manifest file '../../build/stream_ros/stream_ros.egg-info/SOURCES.txt'
+writing manifest file '../../build/stream_ros/stream_ros.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/artem/ros2_ws/build/stream_ros/build
+creating /home/artem/ros2_ws/build/stream_ros/build/lib
+creating /home/artem/ros2_ws/build/stream_ros/build/lib/stream_ros
+copying stream_ros/ros_stream.py -> /home/artem/ros2_ws/build/stream_ros/build/lib/stream_ros
+copying stream_ros/__init__.py -> /home/artem/ros2_ws/build/stream_ros/build/lib/stream_ros
+running install
+running install_lib
+creating /home/artem/ros2_ws/install/stream_ros/lib/python3.12/site-packages/stream_ros
+copying /home/artem/ros2_ws/build/stream_ros/build/lib/stream_ros/ros_stream.py -> /home/artem/ros2_ws/install/stream_ros/lib/python3.12/site-packages/stream_ros
+copying /home/artem/ros2_ws/build/stream_ros/build/lib/stream_ros/__init__.py -> /home/artem/ros2_ws/install/stream_ros/lib/python3.12/site-packages/stream_ros
+byte-compiling /home/artem/ros2_ws/install/stream_ros/lib/python3.12/site-packages/stream_ros/ros_stream.py to ros_stream.cpython-312.pyc
+byte-compiling /home/artem/ros2_ws/install/stream_ros/lib/python3.12/site-packages/stream_ros/__init__.py to __init__.cpython-312.pyc
+running install_data
+creating /home/artem/ros2_ws/install/stream_ros/share/ament_index
+creating /home/artem/ros2_ws/install/stream_ros/share/ament_index/resource_index
+creating /home/artem/ros2_ws/install/stream_ros/share/ament_index/resource_index/packages
+copying resource/stream_ros -> /home/artem/ros2_ws/install/stream_ros/share/ament_index/resource_index/packages
+copying package.xml -> /home/artem/ros2_ws/install/stream_ros/share/stream_ros
+running install_egg_info
+Copying ../../build/stream_ros/stream_ros.egg-info to /home/artem/ros2_ws/install/stream_ros/lib/python3.12/site-packages/stream_ros-0.0.0-py3.12.egg-info
+running install_scripts
+Installing ros_stream script to /home/artem/ros2_ws/install/stream_ros/lib/stream_ros
+writing list of installed files to '/home/artem/ros2_ws/build/stream_ros/install.log'

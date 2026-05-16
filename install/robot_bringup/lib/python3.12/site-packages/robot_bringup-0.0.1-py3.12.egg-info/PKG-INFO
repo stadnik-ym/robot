@@ -1,0 +1,7 @@
+Metadata-Version: 2.1
+Name: robot-bringup
+Version: 0.0.1
+Summary: Robot bringup with lidar obstacle avoidance
+Maintainer: Artem
+Maintainer-email: artem@example.com
+License: Apache License 2.0

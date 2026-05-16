@@ -1,0 +1,6 @@
+[console_scripts]
+aruco_detector_node = robot_vision.aruco_detector_node:main
+camera_capture_node = robot_vision.camera_capture_node:main
+lidar_avoidance_node = robot_vision.lidar_avoidance_node:main
+mission_master_node = robot_vision.mission_master_node:main
+vision_processor_node = robot_vision.vision_processor_node:main
